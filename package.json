@@ -1,0 +1,24 @@
+{
+  "name": "agy-powertools-mods-family-usage",
+  "version": "1.4.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test tests/*.test.mjs",
+    "dev": "node scripts/build.mjs && node scripts/dev-server.mjs --port 18765",
+    "install:local": "node scripts/build.mjs && node scripts/install.mjs",
+    "join": "node scripts/join.mjs",
+    "uninstall:local": "node scripts/uninstall.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "esbuild": "^0.28.2",
+    "zod": "^4.6.7"
+  }
+}

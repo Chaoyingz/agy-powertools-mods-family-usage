@@ -1,0 +1,11 @@
+{
+  "name": "agy-powertools-mods-family-usage",
+  "displayName": "Family Usage",
+  "version": "1.4.0",
+  "author": "community",
+  "description": "Full-page family group Antigravity quota, token usage, and model breakdown dashboard via a self-hosted Cloudflare Worker.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开家庭组用量看板查看所有成员的配额和模型消耗"
+  ]
+}

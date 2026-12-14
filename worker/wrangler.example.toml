@@ -1,0 +1,18 @@
+name = "agy-family-usage"
+main = "src/index.mjs"
+compatibility_date = "2026-01-01"
+
+# 1. Copy this file to worker/wrangler.toml:
+#      cp worker/wrangler.example.toml worker/wrangler.toml
+# 2. Create the KV namespace:
+#      npx wrangler kv namespace create FAMILY_KV
+# 3. Replace the placeholder id below with the output id.
+[[kv_namespaces]]
+binding = "FAMILY_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+[vars]
+# Optional: set a secret via `npx wrangler secret put ADMIN_SECRET`
+# if you want to restrict who can create new teams on this Worker.
+MAX_MEMBERS_PER_TEAM = "20"
+MAX_INVITES_PER_TEAM = "20"
